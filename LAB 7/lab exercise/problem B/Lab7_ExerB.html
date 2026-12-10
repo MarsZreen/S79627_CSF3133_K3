@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <!-- External stylesheet for layout, overlays, profile card, and responsive form -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+    <!-- Fixed left vertical navigation bar -->
+    <nav class="side-nav" aria-label="KampusFit sections">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main page container offset from the fixed side navigation -->
+    <div class="main-container">
+        <!-- Hero banner with centered semi-transparent overlay -->
+        <header class="hero-banner">
+            <img src="kampusfit-banner.jpg" alt="KampusFit campus fitness training session">
+            <div class="hero-overlay">
+                <h1>KampusFit</h1>
+                <p>Train smart, build strength, and stay consistent on campus.</p>
+            </div>
+        </header>
+
+        <!-- About section -->
+        <section id="about" class="section-card">
+            <h2>About KampusFit</h2>
+            <p>
+                KampusFit is a student fitness club welcoming beginners and regular lifters alike.
+                We run structured group workouts, conditioning runs, and beginner form clinics around campus.
+            </p>
+        </section>
+
+        <!-- Coach section with profile card -->
+        <section id="coach" class="section-card">
+            <h2>Meet the Coach</h2>
+            <article class="profile-card">
+                <img src="coach.jpg" alt="Coach Daniel Lim" class="coach-photo">
+                <h3>Daniel Lim</h3>
+                <p class="coach-role">Head Strength &amp; Conditioning Coach</p>
+                <p class="coach-bio">
+                    Certified fitness trainer focused on safe progressive overload, mobility, and sustainable habits for busy students.
+                </p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+                </div>
+                <button type="button" id="contact-coach-btn" class="btn">Contact</button>
+                <p id="coach-contact-msg" class="helper-text" aria-live="polite"></p>
+            </article>
+        </section>
+
+        <!-- Join section with form completion progress bar and form over background image -->
+        <section id="join" class="section-card">
+            <h2>Join KampusFit</h2>
+
+            <!-- Form completion progress bar (25% per filled required field) -->
+            <div class="progress-wrapper">
+                <div class="progress-header">
+                    <span>Form Completion</span>
+                    <span id="progress-text">0%</span>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill" id="form-progress-bar"></div>
+                </div>
+                <p id="ready-msg" class="ready-msg" aria-live="polite"></p>
+            </div>
+
+            <!-- Membership sign-up form placed over a background image -->
+            <div class="form-bg">
+                <form id="membership-form" class="signup-form">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" name="fullName" class="track-field" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" class="track-field" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" class="track-field" required>
+
+                    <label for="activity">Preferred Activity</label>
+                    <select id="activity" name="activity" class="track-field" required>
+                        <option value="">-- Select an activity --</option>
+                        <option value="Strength Training">Strength Training</option>
+                        <option value="HIIT & Cardio">HIIT &amp; Cardio</option>
+                        <option value="Morning Jogging">Morning Jogging</option>
+                        <option value="Mobility & Core">Mobility &amp; Core</option>
+                    </select>
+
+                    <button type="submit" id="submit-btn" class="btn">Submit Membership</button>
+                    <p id="form-feedback" class="helper-text" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <!-- External JavaScript for progress tracking and button interactions -->
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>

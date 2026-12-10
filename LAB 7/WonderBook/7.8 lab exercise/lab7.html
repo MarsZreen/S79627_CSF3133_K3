@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab Exercise 7 - Advanced Web Design and Interaction</title>
+  <link rel="stylesheet" href="lab7.css">
+</head>
+<body>
+  <nav class="side-nav">
+    <a href="#banner">Banner</a>
+    <a href="#slideshow">Slideshow</a>
+    <a href="#profile">Profile</a>
+    <a href="#progress">Progress</a>
+    <a href="#collapsible">More Info</a>
+  </nav>
+
+  <main class="main-content">
+    <section id="banner" class="card">
+      <div class="image-container">
+        <img src="scenery.jpg" alt="Featured Scenery">
+        <div class="overlay-text">Lab 7 Interactive Showcase</div>
+      </div>
+    </section>
+
+    <section id="slideshow" class="card">
+      <h2>Automatic Slideshow</h2>
+      <div class="slideshow-container">
+        <div class="slide fade"><img src="image1.jpeg" alt="Slide 1"></div>
+        <div class="slide fade"><img src="image2.jpeg" alt="Slide 2"></div>
+        <div class="slide fade"><img src="image3.jpeg" alt="Slide 3"></div>
+      </div>
+    </section>
+
+    <section id="profile" class="card">
+      <h2>Profile Card</h2>
+      <div class="profile-card">
+        <h3>Ammar Hasreen</h3>
+        <p>Software Engineering Student (FSKM, UMT)</p>
+        <p>Web Design & Interactive UI Practice</p>
+        <button type="button" onclick="alert('Contact request sent!')">Contact</button>
+      </div>
+    </section>
+
+    <section id="progress" class="card">
+      <h2>Lab Completion Progress</h2>
+      <div class="progress-container">
+        <div class="progress-bar" id="labProgress">85%</div>
+      </div>
+      <button type="button" onclick="adjustProgress(-15)">-15%</button>
+      <button type="button" onclick="adjustProgress(15)">+15%</button>
+    </section>
+
+    <section id="collapsible" class="card">
+      <h2>Collapsible Details</h2>
+      <button type="button" class="collapsible">Toggle Interaction Notes</button>
+      <div class="collapsible-content">
+        <p>This section combines CSS positioning, transitions, and JavaScript DOM updates in one page.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="lab7.js"></script>
+</body>
+</html>

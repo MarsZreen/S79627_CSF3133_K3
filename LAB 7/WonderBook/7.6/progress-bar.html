@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Progress Bar</title>
+  <link rel="stylesheet" href="progress-bar.css">
+</head>
+<body>
+  <div class="progress-wrapper">
+    <h2>Task Progress</h2>
+    <div class="progress-container">
+      <div class="progress-bar" id="progressBar">0%</div>
+    </div>
+    <div class="controls">
+      <button onclick="updateProgress(-20)">-20%</button>
+      <button onclick="updateProgress(20)">+20%</button>
+    </div>
+  </div>
+
+  <script src="progress-bar.js"></script>
+</body>
+</html>
