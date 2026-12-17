@@ -1,0 +1,130 @@
+/* Theme variables and brand colors */
+:root {
+  --brand: #0e7490;
+  --brand-dark: #0b3c49;
+  --brand-sand: #fdf6e7;
+  --brand-accent: #f2b544;
+  --bs-primary: #0e7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333b;
+  --bs-body-font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+/* Base typography and section heading underline */
+body {
+  color: var(--bs-body-color);
+  font-family: var(--bs-body-font-family);
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.section-heading {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.45rem;
+}
+
+.section-heading::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  background-color: var(--brand-accent);
+  margin: 0.4rem auto 0;
+}
+
+/* Navbar, logo badge, and custom resort button */
+.navbar.bg-brand-dark,
+footer.bg-brand-dark {
+  background-color: var(--brand-dark);
+}
+
+.brand-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--brand-accent);
+  color: var(--brand-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.btn-resort {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #1b262c;
+  font-weight: 600;
+}
+
+.btn-resort:hover,
+.btn-resort:focus {
+  background-color: #e0a332;
+  border-color: #e0a332;
+  color: #1b262c;
+}
+
+/* Hero slides, rooms section, and room cards */
+.carousel-slide-bg {
+  min-height: 440px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.slide-1 {
+  background-image: linear-gradient(rgba(11, 60, 73, 0.68), rgba(14, 116, 144, 0.72));
+}
+
+.slide-2 {
+  background-image: linear-gradient(rgba(11, 60, 73, 0.72), rgba(19, 78, 94, 0.75));
+}
+
+.slide-3 {
+  background-image: linear-gradient(rgba(34, 51, 59, 0.7), rgba(14, 116, 144, 0.72));
+}
+
+.hero-caption-box {
+  color: #ffffff;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+}
+
+.rooms-section {
+  background-color: var(--brand-sand);
+}
+
+.room-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(11, 60, 73, 0.12);
+}
+
+.room-thumb {
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+}
+
+.room-garden {
+  background-image: linear-gradient(135deg, #38bdf8, #0e7490);
+}
+
+.room-seaview {
+  background-image: linear-gradient(135deg, #f2b544, #0e7490);
+}
+
+.room-chalet {
+  background-image: linear-gradient(135deg, #bae6fd, #0b3c49);
+}
+
+.resort-svg-box {
+  background-color: #d8eef5;
+}

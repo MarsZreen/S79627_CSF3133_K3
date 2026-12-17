@@ -1,0 +1,104 @@
+/* Custom Bootstrap theme variables and brand colors */
+:root {
+  --bs-primary: #6d28d9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-body-font-family: "Inter", Arial, sans-serif;
+  --tz-accent: #fbbf24;
+  --tz-dark: #1b1446;
+}
+
+/* Base body and paragraph readability */
+body {
+  font-family: var(--bs-body-font-family);
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Heading font family */
+h1, h2, h3, .navbar-brand {
+  font-family: "Space Grotesk", Arial, sans-serif;
+}
+
+/* Active navigation link highlight */
+.navbar .nav-link.active {
+  color: var(--tz-accent);
+  font-weight: 600;
+  border-bottom: 2px solid var(--tz-accent);
+}
+
+/* Hero banner with cover background */
+.hero-header {
+  background-image: linear-gradient(120deg, rgba(27, 20, 70, 0.92), rgba(109, 40, 217, 0.88));
+  background-size: cover;
+  background-position: center;
+}
+
+/* Product cards and hover lift */
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Product card artwork areas */
+.product-thumb {
+  height: 150px;
+  background-size: cover;
+  background-position: center;
+}
+
+.thumb-mouse {
+  background-image: linear-gradient(135deg, #c4b5fd, #6d28d9);
+}
+
+.thumb-hub {
+  background-image: linear-gradient(135deg, #fbbf24, #9333ea);
+}
+
+.thumb-stand {
+  background-image: linear-gradient(135deg, #93c5fd, #1e1b4b);
+}
+
+/* Branded action buttons */
+.btn-theme {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.btn-theme:hover,
+.btn-theme:focus {
+  background-color: #5b21b6;
+  border-color: #5b21b6;
+  color: #ffffff;
+}
+
+.btn-cart {
+  background-color: var(--tz-accent);
+  border-color: var(--tz-accent);
+  color: #1b1446;
+  font-weight: 700;
+}
+
+.btn-cart:hover,
+.btn-cart:focus {
+  background-color: #f59e0b;
+  border-color: #f59e0b;
+  color: #1b1446;
+}
+
+/* Footer styling */
+.site-footer {
+  background-color: #212529;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
